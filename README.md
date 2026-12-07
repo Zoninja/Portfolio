@@ -1,11 +1,11 @@
-# Portfolio
-Check out my class projects!
+# Azon's Portfolio
+Check out my projects!
 
 ---
 
 ## About Me
-Hi, I'm **Azon**, a Master's in Digital Media student at the **University of Central Florida**.
-I love making a plethora of content, from interactive experiences to films and photography.
+Hi, I'm **Azon**, a Master's student in Digital Media at the **University of Central Florida**.
+I like to make a plethora of content from films to graphics, and now I'm learning some programming.
 
 **Contact:** [abzon312@gmail.com](mailto:abzon312@gmail.com)
 
@@ -13,7 +13,7 @@ I love making a plethora of content, from interactive experiences to films and p
 
 ---
 
-## Projects
+## Class Projects
 
 ### Project 1: Escape the Woods — *Adventure Game*
 

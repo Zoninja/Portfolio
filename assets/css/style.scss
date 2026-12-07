@@ -49,3 +49,15 @@ $color-2: #4e4376;
   color: $color-2;
   font-weight: 600;
 }
+
+/* Profile photo */
+.main-content .profile-photo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}

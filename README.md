@@ -1,3 +1,4 @@
+<img src="headshot.png" alt="Photo of Azon" class="profile-photo">
 # Azon's Portfolio
 Check out my projects!
 

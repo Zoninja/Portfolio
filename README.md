@@ -46,24 +46,24 @@ A platform adventure game where the player *plays as a small Mockingbird, collec
 
 <iframe src="https://editor.p5js.org/Zoninja/full/i6Oe7i2ns" width="810" height="850" style="border:none;" scrolling="no" allow="xr-spatial-tracking; fullscreen" allowfullscreen></iframe>
 
-A 3D / VR scene built with p5.js and A-Frame where the viewer explores a room built from Lego-style blocks and can *[what can they do? look around, walk through, click on things?]*.
+A 3D / VR scene built with p5.js and A-Frame where the viewer explores a room with Lego blocks.
 
-**Why I made it:** *I loved building Legos as a kid and I wanted to try and build 3D renderings of the blocks and a typical play session.*
+**Why I made it:** *I loved building random things with Legos as a kid and I wanted to try and build some in a typical play session.*
 
 [Try it on p5.js](https://editor.p5js.org/Zoninja/full/i6Oe7i2ns)
 [Code on p5.js](https://editor.p5js.org/Zoninja/sketches/i6Oe7i2ns) | [Code on GitHub](https://github.com/YOUR_USERNAME/lego-room)
 
 ---
 
-### External Project: *Serendipity* — *Short Film*
+### External Project: *Serendipity (2018)* — *Short Film*
 
 <iframe width="640" height="360" src="https://www.youtube.com/embed/SVrNLfJOSvs" title="Serendipity short film" style="border:none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-*Rideshares are convenient, but are they too convenient? Be careful who's car you get in, you might not get out.*
+*Ride shares are convenient, but are they too convenient? Be careful who's car you get in, you might not get out.*
 Made for *Film Production* class at Valencia.
 
 **Why I'm proud of it:** *This was one of my first film projects that I cast actors and recruited a crew for. Blood, sweat, and tears were put into making this.*
 
-**My role:** *I put on a all the hats making this film, from the writer, the director, the cinematographer to the editor. But even after covering those roles, I needed a lot more help from others!*
+**My role:** *I put on a lot of hats making this film, from the writer, the director, the cinematographer to the editor. But even after covering those roles, I needed a lot more help from others!*
 
 [Watch on YouTube](https://youtu.be/SVrNLfJOSvs)

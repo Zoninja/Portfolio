@@ -20,7 +20,7 @@ I like to make a plethora of content from films to graphics, and now I'm learnin
 
 <iframe src="https://editor.p5js.org/Zoninja/full/QnToey-LQ" width="810" height="850" style="border:none;" scrolling="no" allowfullscreen></iframe>
 
-An escape room game where the player *gets stuck in the middle of the woods and has to find a way to escape the eerie environment and suspicious characters.*.
+An escape room game where the player gets stuck in the middle of the woods and has to find a way to escape the eerie environment and suspicious characters.
 
 **Why I made it:** *I wanted to make a short horror game that feels like a scary story you get to make choices in. The idea of your car breaking down at night in the middle of the woods seemed like a simple setup that could still be creepy. I mainly wanted to practice building scenes (rooms) that connect to each other, keeping track of items the player picks up, and using those items to unlock different outcomes, like needing the flashlight to survive the path or the Crucifix to survive the girl.*
 
@@ -33,7 +33,7 @@ An escape room game where the player *gets stuck in the middle of the woods and 
 
 <iframe src="https://editor.p5js.org/Zoninja/full/b84AP9G_2" width="810" height="750" style="border:none;" scrolling="no" allowfullscreen></iframe>
 
-A platform adventure game where the player *plays as a small Mockingbird, collecting feathers and songs and learning more and making friends with other birds*.
+A platform adventure game where the player plays as a small Mockingbird, collecting feathers and songs and learning more and making friends with other birds.
 
 **Why I made it:** *My two main inspirations for this game are [Patapon](https://www.bandainamcoent.com/games/patapon-1-plus-2-replay) and [Legend of Zelda: Ocarina of Time](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-125697/), two games where music is how you play. And the biggest inspiration of course is the real-life Mockingbird, who's capable of memorizing and singing over 200 bird songs. I wanted a cozy game where playing music feels like talking to the world, and where every bird you meet has its own personality.*
 

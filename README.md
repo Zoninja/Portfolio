@@ -21,7 +21,7 @@ I love making a plethora of content, from interactive experiences to films and p
 
 An escape room game where the player *gets stuck in the middle of the woods and has to find a way to escape the eerie environment and suspicious characters.*.
 
-**Why I made it:** *This project was inspired by my love of all things horror from films, to games to creepy pastas. I wanted to replicate my childhood favorite escape room Flash games and after watching and playing Resident Evil this year, I was inspired by the franchises aesthetics*
+**Why I made it:** *This project was created by my love of all things horror, from films, to games, to creepy pastas. I wanted to replicate my childhood favorite escape room Flash games and was inspired after watching and playing Resident Evil this year.*
 
 [Play it on p5.js](https://editor.p5js.org/Zoninja/full/QnToey-LQ)
 [Code on p5.js](https://editor.p5js.org/Zoninja/sketches/QnToey-LQ) | [Code on GitHub](https://github.com/YOUR_USERNAME/escape-the-woods)

@@ -22,10 +22,10 @@ I like to make a plethora of content from films to graphics, and now I'm learnin
 
 An escape room game where the player *gets stuck in the middle of the woods and has to find a way to escape the eerie environment and suspicious characters.*.
 
-**Why I made it:** *This project was created by my love of all things horror, from films, to games, to creepy pastas. I wanted to replicate my childhood favorite escape room Flash games and was inspired after watching and playing Resident Evil this year.*
+**Why I made it:** *I wanted to make a short horror game that feels like a scary story you get to make choices in. The idea of your car breaking down at night in the middle of the woods seemed like a simple setup that could still be creepy. I mainly wanted to practice building scenes (rooms) that connect to each other, keeping track of items the player picks up, and using those items to unlock different outcomes, like needing the flashlight to survive the path or the Crucifix to survive the girl.*
 
 [Play it on p5.js](https://editor.p5js.org/Zoninja/full/QnToey-LQ)
-[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/QnToey-LQ) | [Code on GitHub](https://github.com/YOUR_USERNAME/escape-the-woods)
+[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/QnToey-LQ) | [Code on GitHub](https://github.com/Zoninja/escape-the-woods)
 
 ---
 
@@ -35,10 +35,10 @@ An escape room game where the player *gets stuck in the middle of the woods and 
 
 A platform adventure game where the player *plays as a small Mockingbird, collecting feathers and songs and learning more and making friends with other birds*.
 
-**Why I made it:** *My two main inspiration for this game are [Patapon](https://www.bandainamcoent.com/games/patapon-1-plus-2-replay) and [Legend of Zelda: Ocarina of Time](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-125697/). And the biggest inspiration of course is the real life Mockingbird, who's capable of memorizing and singing over 200 bird songs.*
+**Why I made it:** *My two main inspirations for this game are [Patapon](https://www.bandainamcoent.com/games/patapon-1-plus-2-replay) and [Legend of Zelda: Ocarina of Time](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-125697/), two games where music is how you play. And the biggest inspiration of course is the real-life Mockingbird, who's capable of memorizing and singing over 200 bird songs. I wanted a cozy game where playing music feels like talking to the world, and where every bird you meet has its own personality.*
 
 [Play it on p5.js](https://editor.p5js.org/Zoninja/full/b84AP9G_2)
-[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/b84AP9G_2) | [Code on GitHub](https://github.com/YOUR_USERNAME/birds-of-a-feather)
+[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/b84AP9G_2) | [Code on GitHub](https://github.com/Zoninja/birds-of-a-feather)
 
 ---
 
@@ -48,10 +48,10 @@ A platform adventure game where the player *plays as a small Mockingbird, collec
 
 A 3D / VR scene built with p5.js and A-Frame where the viewer explores a room with Lego blocks.
 
-**Why I made it:** *I loved building random things with Legos as a kid and I wanted to try and build some in a typical play session.*
+**Why I made it:** *I wanted to try building something in 3D that I couldn't do in 2D: a space you can actually walk through and look at from every side. LEGO felt like the perfect fit, since every brick is just simple shapes (a box with cylinders on top), so I could build a whole room the same way you build with real bricks, one piece at a time.*
 
 [Try it on p5.js](https://editor.p5js.org/Zoninja/full/i6Oe7i2ns)
-[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/i6Oe7i2ns) | [Code on GitHub](https://github.com/YOUR_USERNAME/lego-room)
+[Code on p5.js](https://editor.p5js.org/Zoninja/sketches/i6Oe7i2ns) | [Code on GitHub](https://github.com/Zoninja/lego-room)
 
 ---
 
